@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | IT Fresher</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 8%;
+            background: #111827;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin: 15px 0;
+        }
+
+        .hero span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #38bdf8;
+            color: #0f172a;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 25px;
+            font-weight: bold;
+        }
+
+        h2 {
+            color: #38bdf8;
+            margin-bottom: 25px;
+        }
+
+        .skills, .projects {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            flex: 1 1 220px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            line-height: 1.6;
+            margin-top: 12px;
+        }
+
+        .skill {
+            background: #1e293b;
+            padding: 15px 25px;
+            border-radius: 8px;
+        }
+
+        .about p, .education p, .contact p {
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111827;
+            color: #94a3b8;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 8px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            section {
+                padding: 60px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>MyPortfolio</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <p>Hello, I'm Tejaswini Patil.</p>
+    <h1>Your <span>Name</span></h1>
+    <h2>IT Fresher | Web Developer</h2>
+
+    <p>
+        Passionate IT fresher eager to learn new technologies,
+        build innovative projects and start my career in IT.
+    </p>
+
+    <a href="#contact" class="btn">Contact Me</a>
+</section>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+
+    <p>
+        I am an enthusiastic IT fresher with a strong interest
+        in technology and software development. I enjoy learning
+        new skills, solving problems and developing useful
+        applications. I am looking for an opportunity to begin
+        my professional career and contribute to a team.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Python</div>
+        <div class="skill">Java</div>
+        <div class="skill">SQL</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects">
+        <div class="card">
+            <h3>Personal Portfolio</h3>
+            <p>
+                A responsive personal website created using
+                HTML and CSS to showcase my skills and projects.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Student Management System</h3>
+            <p>
+                A student record management application
+                designed to manage student information.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Mini Web Project</h3>
+            <p>
+                A simple interactive web application
+                created to practice programming skills.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="education" id="education">
+    <h2>Education</h2>
+
+    <p>
+        Degree: B.tech CSE<br>
+        College: Dr.D.Y.Patil COE Salokhenagar<br>
+        Graduation Year: 2026<br>
+        Location: Maharashtra, India
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+
+    <p>Email: patiltejaswini033@gmail.com</p>
+    <p>LinkedIn: linkedin.com/in/yourprofile</p>
+    <p>GitHub: github.com/yourprofile</p>
+
+    <a href="mailto:patiltejaswini033@gmail" class="btn">
+        Hire Me
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Tejaswini | IT Fresher</p>
+</footer>
+
+</body>
+</html>
