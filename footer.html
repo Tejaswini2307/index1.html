@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsletter</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+        body{
+            background: #f8fafc;
+        
+        }
+        .container{
+            max-width: 1280px;
+            width: 100%;
+            margin: 0 auto;
+        }
+        .top-light-bg{
+            height: 155px;
+            background: #f8fafc;
+        }
+        .Footer-wrapper{
+            background-color: #0b1120;
+            color: #94a3b8;
+            position: relative;
+            padding-top: 150px;
+            padding-bottom: 10px;
+            width: 100%;
+            height: auto;
+        }
+        .newsletter-container{
+            position: absolute;
+            top: -85px;
+            left: 5%;
+           right: 5%;
+           max-width: 1280px;
+           margin: 0 auto;
+           z-index: 2;
+        }
+        .newsletter-box{
+            background-color: #5445e5;
+            border-radius:16px;
+            padding:40px 48px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 20px;
+            color: #ffffff;
+            width: 100%;
+        }
+        .newsletter-info h2{
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .newsletter-info p{
+            font-size: 15px;
+            color: #e0e7ff;
+        }
+        .subscribe-form{
+            max-width: 415px;
+            width: 100%;
+        }
+        .subscribe-form{
+            background: #ffffff;
+            padding: 6px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            width: 100%;
+            max-width: 415px;
+        }
+        .subscribe-form input{
+            border: none;
+            outline: none;
+            padding: 10px 14px;
+            font-size: 14px;
+            color: #0f172a;
+            flex: 1;
+            background: transparent;
+        }
+        .subscribe-form input::placeholder{
+            color: #94a3b8; 
+        }
+        .subscribe-form button{
+            background: #0f172a;
+            color: #ffffff;
+            border: none;
+            outline: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .subscribe-form button:hover{
+            background: #1e293b;
+        }
+        .footer-content{
+            padding: 0 80px 100px 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        .brand-col{
+            width: 38%;
+            margin-right: 80px;
+        }   
+        .brand-logo{
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color:#ffffff;
+        }
+        .brand-logo span{
+            color:#6366f1;
+        } 
+        .brand-col p{
+            font-size: 14px;
+            line-height: 1.65;
+            color:#94a3b8;
+            margin-bottom: 24px;
+        }
+        .social-links{
+            display: flex;
+            gap: 12px;
+        }
+        .social-links a{
+            width:36px;
+            height:36px;
+            background-color: #161f33;
+            color: #ffffff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+         }
+        .social-links a:hover{
+            background-color: #5445e5;
+        }
+        .links-columns{
+            display: flex;
+            gap: 115px;
+        }
+        .col h4{
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        .col ul{
+            list-style: none;
+        }
+        .col ul li{
+            margin-bottom: 14px;
+            font-size: 14px;
+        }
+        .col ul li a{
+            color: #94a3b8;
+            text-decoration: none;
+
+        }
+        .col ul li a:hover{
+            color: #ffffff;
+        }
+        .contact-items li{
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #94a3b8;
+        }
+        .footer-bottom{
+            border-top: 1px solid #334155;
+            padding: 24px 25px ;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+            color:#94a3b8;
+            width: 100%;
+        }
+        .legal-links{
+            position:static;
+            bottom:20px;
+            right:25px;
+            display: flex;
+            gap: 24px;
+            margin:0;
+        
+        }
+        .legal-links a{
+            color: #94a3b8;
+            text-decoration: none;
+        
+        }
+        .legal-links a:hover{
+            color: #ffffff;
+        }
+</style>
+
+</head>
+<body>
+    <div class="container">
+        <div class="top-light-bg"></div>
+
+            <footer class="Footer-wrapper">
+                 <div class="newsletter-container">
+                    <div class="newsletter-box">
+                        <div class="newsletter-info">
+                         <h2>subscribe to our newsletter</h2>
+                            <p>Get Weekly CSS tips and free resources.</p>
+                        </div>
+                        <form class="subscribe-form" onsubmit="event.preventDefault();">
+                            <input type="email" placeholder="Enter Your email" required>
+                            <button type="submit">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="footer-content">
+                    <div class="brand-col">
+                        <div class="brand-logo">Code<span>Learn</span></div>
+                        <p>We help students learn web development through real projects, simple lessons and friendly mentors.</p>
+                        <div class="social-links">
+                            <a href='#'>f</a>
+                            <a href='#'>in</a>
+                            <a href='#'>X</a>
+                            <a href='#'>▶</a>
+                        </div>
+                    </div>
+                    <div class="links-columns">
+                        <div class="col">
+                            <h4>Company</h4>
+                            <ul>
+                                <li><a href="#">About us</a></li>
+                                <li><a href="#">Careers</a></li>
+                                <li><a href="#">Blog</a></li>
+                                <li><a href="#">Press</a></li>
+                            </ul>
+                        </div>
+            
+                    <div class="col">
+                        <h4>Courses</h4>
+                        <ul>
+                            <li><a href="#">HTML & CSS</a></li>
+                            <li><a href="#">JavaScript</a></li>
+                            <li><a href="#">React</a></li>
+                            <li><a href="#">Node.js</a></li>
+                        </ul>
+                    </div>
+                
+                    <div class="col">
+                        <h4>Contact</h4>
+                        <ul class="contact-items">
+                            <li> 📍 Pune, India</li>
+                            <li> 📞+91 1234567890</li>
+                            <li>✉ hello@codelearn.in</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>© 2026 CodeLearn. All rights reserved.</div>
+                <div class="legal-links">
+                    <a href="#">Terms</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+
+            </footer>
+        </div>
+</body>
+</html>
